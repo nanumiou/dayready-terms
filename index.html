@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DayReady - 이용약관 (Terms of Service)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Outfit:wght@500;700&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --primary: #15803d;
+            --accent: #166534;
+            --bg-gradient: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
+            --card-bg: rgba(255, 255, 255, 0.95);
+            --text-main: #14532d;
+            --text-sub: #3f6212;
+            --border-color: rgba(21, 128, 61, 0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background: var(--bg-gradient);
+            background-attachment: fixed;
+            color: var(--text-main);
+            line-height: 1.7;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            padding: 60px;
+            border-radius: 24px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            border: 1px solid var(--border-color);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        h1 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 12px;
+            letter-spacing: -0.03em;
+        }
+
+        .last-updated {
+            color: var(--text-sub);
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.4rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: var(--primary);
+            border-bottom: 2px solid var(--primary);
+            display: inline-block;
+            padding-bottom: 4px;
+        }
+
+        p {
+            margin-bottom: 16px;
+            color: var(--text-sub);
+        }
+
+        .data-card {
+            background: #ffffff;
+            border: 1px solid #dcfce7;
+            padding: 24px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+        }
+
+        .data-card h3 {
+            font-size: 1rem;
+            margin-bottom: 12px;
+            color: var(--primary);
+            font-weight: 700;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        li {
+            position: relative;
+            padding-left: 18px;
+            margin-bottom: 10px;
+            color: var(--text-sub);
+            font-size: 0.95rem;
+        }
+
+        li::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: var(--primary);
+            font-weight: bold;
+        }
+
+        .highlight-box {
+            background: #f0fdf4;
+            padding: 24px;
+            border-radius: 12px;
+            border-left: 4px solid var(--primary);
+            margin: 24px 0;
+        }
+
+        .highlight-box p {
+            margin-bottom: 0;
+            font-weight: 600;
+            color: var(--primary);
+        }
+
+        a { color: #15803d; text-decoration: none; font-weight: 600; }
+        a:hover { text-decoration: underline; }
+
+        .footer {
+            margin-top: 60px;
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid #dcfce7;
+            font-size: 0.8rem;
+            color: var(--text-sub);
+        }
+
+        .contact-box {
+            background: #f0fdf4;
+            padding: 24px;
+            border-radius: 12px;
+            margin-top: 20px;
+        }
+
+        [lang="ko"] .en-content { display: none !important; }
+        [lang="en"] .ko-content { display: none !important; }
+
+        @media (max-width: 600px) {
+            .container { padding: 30px; }
+            h1 { font-size: 2rem; }
+        }
+    </style>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const urlParams = new URLSearchParams(window.location.search);
+            const langParam = urlParams.get('lang');
+            let targetLang = 'en';
+            if (langParam === 'ko' || langParam === 'en') {
+                targetLang = langParam;
+            } else {
+                const userLang = navigator.language || navigator.userLanguage;
+                if (userLang.startsWith('ko')) targetLang = 'ko';
+            }
+            document.documentElement.setAttribute('lang', targetLang);
+        });
+    </script>
+</head>
+
+<body>
+    <div class="container">
+        <!-- Korean Content -->
+        <div class="ko-content">
+            <header>
+                <h1>DayReady</h1>
+                <p>이용약관 (Terms of Service)</p>
+                <p class="last-updated">Last Updated: May 14, 2026</p>
+            </header>
+
+            <section>
+                <h2>1. 약관의 수락</h2>
+                <p>DayReady(이하 "앱")를 다운로드, 설치, 또는 사용함으로써 귀하는 본 이용약관에 동의하게 됩니다. 본 약관에 동의하지 않는 경우 앱을 사용할 수 없습니다.</p>
+            </section>
+
+            <section>
+                <h2>2. 서비스의 성격</h2>
+                <p>DayReady는 사용자에게 오늘의 명언, 날씨 정보 및 연간 진행 상태를 시각화하여 제공하는 무료 앱입니다. 본 서비스는 광고(Google AdMob) 노출을 통해 무료로 운영됩니다.</p>
+            </section>
+
+            <section>
+                <h2>3. 서비스 이용 및 지적재산권</h2>
+                <div class="data-card">
+                    <h3>콘텐츠 저작권</h3>
+                    <p>앱에서 제공되는 UI 디자인, 아이콘, 달력 애니메이션 등 모든 지적재산권은 당사에 귀속됩니다. 제공되는 명언 정보는 공익적인 목적으로 제공되며, 이를 상업적으로 대량 복제하거나 무단 배포하는 행위는 금지됩니다.</p>
+                </div>
+            </section>
+
+            <section>
+                <h2>4. 책임의 한계 (면책 조항)</h2>
+                <div class="highlight-box">
+                    <p>정보의 정확성에 대하여</p>
+                </div>
+                <ul>
+                    <li><strong>날씨 정보:</strong> 본 앱에서 제공하는 날씨 정보는 외부 API(WeatherAPI)를 기반으로 하며, 실제 기상 상황과 차이가 있을 수 있습니다. 당사는 기상 정보의 오차로 인해 발생하는 어떠한 손해에 대해서도 책임을 지지 않습니다.</li>
+                    <li><strong>서비스 중단:</strong> 천재지변, 서버 점검, 네트워크 장애 등 불가항력적인 사유로 서비스가 일시 중단될 수 있습니다.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>5. 데이터의 관리</h2>
+                <p>DayReady는 별도의 회원가입 없이 사용할 수 있으며, 사용자의 설정 및 날씨 캐시 데이터는 기기 내 로컬 저장소에만 보관됩니다. 앱을 삭제할 경우 모든 데이터는 삭제되며 복구할 수 없습니다.</p>
+            </section>
+
+            <section>
+                <h2>6. 개인정보 보호</h2>
+                <p>위치 정보 및 광고 식별자 처리에 관한 상세 내용은 <a href="../privacy/?lang=ko">개인정보처리방침</a>에서 확인하실 수 있습니다.</p>
+            </section>
+
+            <section>
+                <h2>7. 문의처</h2>
+                <div class="contact-box">
+                    <p>서비스 이용 또는 약관과 관련하여 궁금하신 점은 아래로 연락 부탁드립니다.</p>
+                    <p style="margin-top: 10px;"><strong>이메일:</strong> support@franholdings.cloud</p>
+                </div>
+            </section>
+
+            <div class="footer">
+                &copy; 2026 프랜홀딩스. All rights reserved.
+                <br><br>
+                <a href="?lang=en" style="color: var(--text-sub); text-decoration: none; font-weight: 600;">English Version</a>
+            </div>
+        </div>
+
+        <!-- English Content -->
+        <div class="en-content">
+            <header>
+                <h1>DayReady</h1>
+                <p>Terms of Service</p>
+                <p class="last-updated">Last Updated: May 14, 2026</p>
+            </header>
+
+            <section>
+                <h2>1. Acceptance of Terms</h2>
+                <p>By downloading, installing, or using DayReady (the "App"), you agree to be bound by these Terms of Service. If you do not agree to these terms, you may not use the App.</p>
+            </section>
+
+            <section>
+                <h2>2. Nature of Service</h2>
+                <p>DayReady is a free application that provides daily quotes, weather information, and annual progress visualization. This service is operated for free through the display of advertisements (Google AdMob).</p>
+            </section>
+
+            <section>
+                <h2>3. Usage and Intellectual Property</h2>
+                <div class="data-card">
+                    <h3>Content Copyright</h3>
+                    <p>All intellectual property rights, including UI design, icons, and calendar animations, belong to us. Quotes are provided for public interest, and commercial reproduction or unauthorized distribution is prohibited.</p>
+                </div>
+            </section>
+
+            <section>
+                <h2>4. Limitation of Liability (Disclaimer)</h2>
+                <div class="highlight-box">
+                    <p>Regarding Accuracy of Information</p>
+                </div>
+                <ul>
+                    <li><strong>Weather Info:</strong> Weather data is based on an external API (WeatherAPI) and may differ from actual conditions. We are not liable for any losses caused by inaccuracies in meteorological data.</li>
+                    <li><strong>Service Interruption:</strong> Service may be temporarily suspended due to natural disasters, server maintenance, or network failures.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>5. Data Management</h2>
+                <p>DayReady can be used without registration. User settings and weather cache are stored locally on your device. Deleting the app will remove all data permanently, and it cannot be recovered.</p>
+            </section>
+
+            <section>
+                <h2>6. Privacy</h2>
+                <p>Details regarding the handling of location data and ad identifiers can be found in our <a href="../privacy/?lang=en">Privacy Policy</a>.</p>
+            </section>
+
+            <section>
+                <h2>7. Contact Information</h2>
+                <div class="contact-box">
+                    <p>If you have any questions regarding the service or these terms, please contact us below.</p>
+                    <p style="margin-top: 10px;"><strong>Email:</strong> support@franholdings.cloud</p>
+                </div>
+            </section>
+
+            <div class="footer">
+                &copy; 2026 Franholdings. All rights reserved.
+                <br><br>
+                <a href="?lang=ko" style="color: var(--text-sub); text-decoration: none; font-weight: 600;">한국어 버전</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
